@@ -30,9 +30,12 @@ importClass(Packages.com.tivoli.am.fim.trustserver.sts.utilities.IDMappingExtUti
 // template page. Is an empty map passed in.
 //
 
-function isUsernameValid() {
-	// Implement username validation here
-	return true;
+function isUsernameValid(username) {
+	// NOTE:
+	// Implement username validation here before enabling this mapping rule.
+	// The default implementation DENIES all access to prevent unauthenticated principal injection. 
+	// Replace this body with a real credential check before deploying.
+	return false;
 }
 
 
